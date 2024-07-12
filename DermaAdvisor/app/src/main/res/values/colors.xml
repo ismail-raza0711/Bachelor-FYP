@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="text_box">#88E3E7F6</color>
+
+    <color name="search_bar">#EFEFEF</color>
+    <color name="border">#A0A0A0</color>
+    <color name="transparent">#00FFFFFF</color>
+    <color name="highlight">#6FBFC8E9</color>
+    <color name="light_grey">#E6E6E6</color>
+    <color name="light_grey_enhanced">#ACACAC</color>
+    <color name="translucent_white">#B6FFFFFF</color>
+    <color name="white">#FFFFFF</color>
+    <color name="light_white">#B3FFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="grey">#C7C7C7</color>
+    <color name="txt_heading">#FF000000</color>
+    <color name="txt">#1B1B1B</color>
+    <color name="sub_txt">#515151</color>
+    <color name="hint">@color/grey</color>
+    <color name="btn_grey">#E3E7F6</color>
+    <color name="bottomSheet">@color/white</color>
+    <color name="bottom_sheet_border">#D0D0D0</color>
+    <color name="red">#FF0303</color>
+    <color name="green">#29FF03</color>
+    <color name="light_green">#9FEF91</color>
+    <color name="dark_green">#19A301</color>
+    <color name="icon">#000000</color>
+    <color name="light_icon">#33363F</color>
+    <color name="grey_icon">#FFA0A0A0</color>
+    <color name="clock">#E88AF2</color>
+
+    //// my colors
+    <color name="tb_border">#12677294</color>
+    <color name="btn_blue">#73BCF1</color>
+    <color name="link">#5176FF</color>
+    <color name="app_blue">#83C4F3</color>
+
+
+
+</resources>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+
+    >
+    <item android:id="@+id/nicHome"
+        android:title=""
+        android:icon="@drawable/ic_home"
+        android:enabled="true"
+        app:showAsAction="ifRoom"
+
+        />
+    <item android:id="@+id/dummy1"
+        android:title=""
+        android:enabled="false"
+        app:showAsAction="ifRoom"
+        />
+    <item android:id="@+id/nicCamera"
+        android:title=""
+        android:icon="@drawable/ic_camera"
+        android:enabled="true"
+        app:showAsAction="ifRoom"
+        />
+    <item android:id="@+id/dummy2"
+        android:title=""
+        android:enabled="false"
+        app:showAsAction="ifRoom"
+        />
+    <item android:id="@+id/nicProfile"
+        android:title=""
+        android:icon="@drawable/ic_profile"
+        android:enabled="true"
+        app:showAsAction="ifRoom"
+        />
+
+</menu>
+
+
+
+<!--    override fun onCreate(savedInstanceState: Bundle?) {-->
+<!--    super.onCreate(savedInstanceState)-->
+<!--    setContentView(R.layout.activity_main)-->
+
+<!--    textView = findViewById(R.id.textView)-->
+<!--    registerForContextMenu(textView)-->
+<!--    }-->
+
+<!--    override fun onCreateContextMenu(menu: ContextMenu?, v: View?, menuInfo: ContextMenu.ContextMenuInfo?) {-->
+<!--    super.onCreateContextMenu(menu, v, menuInfo)-->
+<!--    val inflater: MenuInflater = menuInflater-->
+<!--    inflater.inflate(R.menu.context_menu, menu)-->
+<!--    }-->
+
+<!--    override fun onContextItemSelected(item: MenuItem): Boolean {-->
+<!--    return when (item.itemId) {-->
+<!--    R.id.action_edit -> {-->
+<!--    // Handle edit action-->
+<!--    true-->
+<!--    }-->
+<!--    R.id.action_delete -> {-->
+<!--    // Handle delete action-->
+<!--    true-->
+<!--    }-->
+<!--    else -> super.onContextItemSelected(item)-->
+<!--    }-->
+<!--    }-->

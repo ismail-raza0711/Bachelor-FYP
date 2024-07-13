@@ -42,16 +42,6 @@
         android:layout_marginStart="@dimen/_30sdp"
         />
 
-    <!--<androidx.appcompat.widget.AppCompatImageView
-        android:id="@+id/ivDiseaseResult"
-        android:layout_width="@dimen/_65sdp"
-        android:layout_height="@dimen/_100sdp"
-        app:layout_constraintStart_toEndOf="@id/ivDisease"
-        app:layout_constraintTop_toTopOf="@id/ivDisease"
-        app:layout_constraintBottom_toBottomOf="@id/ivDisease"
-        android:layout_marginStart="@dimen/_30sdp"
-        />-->
-
     <ScrollView
         android:layout_width="match_parent"
         android:layout_height="0dp"
